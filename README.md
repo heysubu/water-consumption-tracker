@@ -298,3 +298,7 @@ MIT License - Free to use and modify
 **💧 Track Water Consumption - Manage Vendors - Generate Invoices - Optimize Costs**
 
 **⭐ If this helps manage your water resources, please star this repository!**
+
+<img width="1280" height="894" alt="Fig2_Vendor_setup_master_sheet_displaying_c" src="https://github.com/user-attachments/assets/5b21c25b-1d53-48ba-b959-81bcd531b4f5" />
+<img width="1277" height="874" alt="Fig1_Daily_water_tracking_ledger_showing_da" src="https://github.com/user-attachments/assets/cac49c5c-cfeb-4574-a1bc-8ed3d6383a8b" />
+<img width="1257" height="852" alt="Fig3_Tenant_invoice_dashboard_with_vendor_d" src="https://github.com/user-attachments/assets/8527122f-a412-4de5-8093-16ad27a6a117" />
